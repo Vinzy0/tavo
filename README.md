@@ -8,6 +8,8 @@ Tavo turns service inquiries into leads and drafts replies for the business owne
 
 I built this solo, from the inquiry form and owner CRM to the backend and Make workflows.
 
+[Read the Tavo case study](docs/CASE_STUDY.md)
+
 ![Tavo's staging CRM showing a synthetic lead from Make, its priority, and the reply-drafting action](docs/evidence/make-complete-crm.png)
 
 ## How it works
