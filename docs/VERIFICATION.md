@@ -23,6 +23,7 @@ Updated 2026-09-29. Public frontend: https://tavo-web-6d8p.onrender.com. Public 
 ## Local checks
 
 - Backend: 59 pytest cases pass with mocked AI/email providers. One dependency deprecation warning remains.
+- Focused offline AI recheck (2026-11-30): three FastAPI backend cases in [`test_ai.py`](../api/tests/test_ai.py) passed. The mocked OpenRouter request uses a JSON schema for classification, and an invalid priority is rejected while the saved lead remains available for an owner retry.
 - Frontend: TypeScript typecheck and Next.js production build pass. The public pages and CRM routes build as dynamic server pages.
 - Fresh SQLite migration and `alembic check` pass through revision 0003 after the deployment changes.
 - Neon Free PostgreSQL 18 in Singapore: migrations and `alembic check` pass. A fake-provider smoke run passed database health, demo login, reset, simulated inquiry, classification, notification activity, stage update, draft without send, safe redirected send, duplicate suppression, and persistence in a new SQLAlchemy session. It made no OpenRouter or Resend network request.
