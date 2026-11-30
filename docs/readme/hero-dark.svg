@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
+  <title id="title">tavo.</title>
+  <desc id="description">Inquiry CRM for service businesses. Built with Next.js, FastAPI, PostgreSQL, and OpenRouter.</desc>
+  <rect width="1200" height="340" rx="18" fill="#0D0D0F"/>
+  <g font-family="Rubik, 'M PLUS Rounded 1c', ui-rounded, 'Segoe UI', system-ui, sans-serif" text-anchor="middle">
+    <text x="600" y="139" fill="#ECEBE8" font-size="136" font-weight="500" letter-spacing="-5">tavo<tspan fill="#EEDC9A">.</tspan></text>
+    <text x="600" y="207" fill="#ECEBE8" font-size="46" letter-spacing="-1">Inquiry CRM for service businesses</text>
+    <g fill="#17171A">
+      <rect x="204" y="241" width="148" height="55" rx="6"/>
+      <rect x="368" y="241" width="156" height="55" rx="6"/>
+      <rect x="540" y="241" width="222" height="55" rx="6"/>
+      <rect x="778" y="241" width="218" height="55" rx="6" fill="#CFC3F0"/>
+    </g>
+    <g fill="#ECEBE8" font-size="36" font-weight="500" letter-spacing="-.6">
+      <text x="278" y="280">Next.js</text>
+      <text x="446" y="280">FastAPI</text>
+      <text x="651" y="280">PostgreSQL</text>
+      <text x="887" y="280" fill="#1A1A1A">OpenRouter</text>
+    </g>
+  </g>
+</svg>
