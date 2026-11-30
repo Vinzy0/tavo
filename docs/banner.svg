@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="t d">
+  <title id="t">Leads, sorted. Replies, approved.</title>
+  <desc id="d">Tavo is an AI-assisted CRM. AI sorts incoming leads and drafts replies, and a person approves every email. The pipeline board is illustrative.</desc>
+  <rect width="1280" height="360" rx="24" fill="#141417"/>
+  <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+    <text x="58" y="122" fill="#ECEBE8" font-size="62" font-weight="600" letter-spacing="-2">Leads, sorted.</text>
+    <text x="58" y="190" fill="#EEDC9A" font-size="62" font-weight="600" letter-spacing="-2">Replies, approved.</text>
+    <text x="61" y="242" fill="#CFCFCB" font-size="22">An AI-assisted CRM where a person sends every email.</text>
+    <path d="M61 272H650" stroke="#2A2A2E"/>
+    <text x="61" y="308" fill="#9A9A9A" font-size="17" xml:space="preserve">FastAPI + Next.js<tspan fill="#EEDC9A">   ·   </tspan>Signed webhooks<tspan fill="#EEDC9A">   ·   </tspan>Live demo</text>
+    <g transform="translate(760 43)">
+      <rect width="460" height="274" rx="18" fill="#1C1C20"/>
+      <g font-size="14" fill="#9A9A9A">
+        <text x="24" y="38">New</text><text x="168" y="38">Contacted</text><text x="312" y="38">Booked</text>
+      </g>
+      <g fill="#26262B">
+        <rect x="24" y="54" width="124" height="62" rx="12"/><rect x="24" y="126" width="124" height="62" rx="12"/><rect x="24" y="198" width="124" height="52" rx="12"/>
+        <rect x="168" y="54" width="124" height="62" rx="12"/><rect x="168" y="126" width="124" height="52" rx="12"/>
+        <rect x="312" y="54" width="124" height="62" rx="12"/>
+      </g>
+      <g fill="#3A3A40">
+        <rect x="36" y="66" width="78" height="7" rx="3.5"/><rect x="36" y="138" width="64" height="7" rx="3.5"/><rect x="36" y="210" width="84" height="7" rx="3.5"/><rect x="36" y="226" width="52" height="7" rx="3.5"/>
+        <rect x="180" y="66" width="70" height="7" rx="3.5"/><rect x="180" y="138" width="88" height="7" rx="3.5"/><rect x="180" y="154" width="56" height="7" rx="3.5"/>
+        <rect x="324" y="66" width="82" height="7" rx="3.5"/>
+      </g>
+      <g font-size="11" font-weight="600" fill="#1A1A1A">
+        <rect x="36" y="84" width="68" height="20" rx="6" fill="#CFC3F0"/><text x="45" y="98">AI sorted</text>
+        <rect x="36" y="156" width="68" height="20" rx="6" fill="#CFC3F0"/><text x="45" y="170">AI sorted</text>
+        <rect x="180" y="84" width="80" height="20" rx="6" fill="#EEDC9A"/><text x="189" y="98">Draft ready</text>
+        <rect x="324" y="84" width="58" height="20" rx="6" fill="#BFD3F0"/><text x="333" y="98">Replied</text>
+      </g>
+    </g>
+  </g>
+</svg>
