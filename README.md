@@ -1,9 +1,6 @@
-<h1>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/hero-dark.svg">
-  <img src="docs/readme/hero-light.svg" alt="Tavo. Inquiry CRM for service businesses." width="100%">
-</picture>
-</h1>
+# Tavo
+
+<img src="docs/banner.svg" width="100%" alt="Tavo is an AI-assisted CRM. AI sorts incoming leads and drafts replies, and a person approves every email.">
 
 Tavo turns service inquiries into leads and drafts replies for the business owner to review.
 
@@ -19,11 +16,6 @@ I built this solo, from the inquiry form and owner CRM to the backend and Make w
 - **Human approval.** The owner reviews and sends every customer email. Drafting alone sends nothing.
 - **Signed webhooks and idempotent replays.** Make verifies the HMAC signature. Replaying intake returns the original lead, and replaying its event leaves the Google Sheets row unchanged.
 - **Demo safety.** The public demo uses synthetic leads and routes email to a Resend test address.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/workflow-dark.svg">
-  <img src="docs/readme/workflow-light.svg" alt="Tavo saves an inquiry as a lead. AI classifies, prioritizes, and summarizes it. Tavo notifies the owner, AI drafts a reply, and the owner approves and sends it. On staging, saving the lead also triggers a signed webhook to Make, which writes to Google Sheets." width="100%">
-</picture>
 
 ## Run locally
 
