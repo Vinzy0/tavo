@@ -16,3 +16,5 @@ web/tsconfig.tsbuildinfo
 
 api/*outbox.jsonl
 web/.env.local
+web/test-results/
+web/playwright-report/

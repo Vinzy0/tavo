@@ -276,3 +276,10 @@ def test_completion_budgets_leave_room_for_reasoning_tokens():
     structured_budget, text_budget = (jsonlib.loads(request.content)["max_tokens"] for request in requests)
     assert structured_budget >= 4000
     assert text_budget >= 2000
+
+
+def test_fake_ai_provider_only_when_e2e_flag_is_set(monkeypatch):
+    monkeypatch.delenv("E2E_FAKE_AI", raising=False)
+    assert isinstance(ai_module.get_ai_provider(), OpenRouterProvider)
+    monkeypatch.setenv("E2E_FAKE_AI", "true")
+    assert isinstance(ai_module.get_ai_provider(), ai_module.FakeAIProvider)
