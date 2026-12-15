@@ -10,6 +10,7 @@ import httpx
 from dotenv import dotenv_values
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
+from . import settings
 from .business import BUSINESS
 from .models import Lead
 
@@ -135,7 +136,28 @@ class OpenRouterProvider:
         raise AIProviderError("AI provider returned an empty response") from failure
 
 
+class FakeAIProvider:
+    """Canned, offline answers for the Playwright suite (same values as the pytest FakeProvider)."""
+
+    model = "test/fake-model"
+
+    def structured(self, system: str, user: str, schema: dict[str, Any]) -> dict[str, Any]:
+        return {
+            "service_category": "Deep Cleaning",
+            "priority": "normal",
+            "summary": ["Customer requested cleaning"],
+            "matched_priority_rules": [],
+            "classification_rationale": "No listed high-priority criteria are present.",
+        }
+
+    def text(self, system: str, user: str) -> str:
+        return "Hi, thanks for contacting us. We would be glad to discuss your request."
+
+
 def get_ai_provider() -> AIProvider:
+    # Test-only seam: E2E_FAKE_AI=true lets CI run the AI flows without an OpenRouter key.
+    if settings.flag("E2E_FAKE_AI"):
+        return FakeAIProvider()
     return OpenRouterProvider()
 
 
